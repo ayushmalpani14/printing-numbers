@@ -1,0 +1,12 @@
+class numbers 
+{ 
+    public static void main(String args[])
+{ 
+int a = 50;
+int b = 51; 
+int result = a + b;
+
+System.out.println(result);
+}
+}
+
